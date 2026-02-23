@@ -141,6 +141,6 @@ All screenshots of the working app are included above for reference – from log
 
 ---
 
-**Author:** md arbab
+**Author:** Ayush Raj
 **Institution:** Birla Institute of Technology, Mesra  
 **Project Type:** Credit Risk Analysis (Loan Portfolio Monitoring & Decisioning)
